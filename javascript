@@ -91,5 +91,24 @@ document.addEventListener("DOMContentLoaded", function () {
   if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
   }
+  
+// Return to Screen 1
+function goHome() {
+  screen2.style.display = "none";
+  screen1.style.display = "block";
+
+  document.querySelector("header").style.display = "";
+  document.querySelector("footer").style.display = "";
+
+  window.scrollTo(0, 0);
+}
+
+// Open Instagram
+document.getElementById("instagramBtn").onclick = function() {
+  window.open(
+    "https://www.instagram.com/_call_me_king_adithya_01/",
+    "_blank"
+  );
+};
 
 });
