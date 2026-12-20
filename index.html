@@ -111,6 +111,56 @@
       const whatsappUrl = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
       window.open(whatsappUrl, "_blank", "noopener");
     });
+
+<!-- ORDER SUCCESS SCREEN -->
+
+<section id="successScreen" style="display:none; min-height:75vh;
+background:#eaf4ff; text-align:center; padding:80px 20px;">
+
+  <div style="max-width:550px; margin:auto; background:white;
+  padding:40px 25px; border-radius:18px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.1);">
+
+    <div style="font-size:75px; color:#16a05a;">✓</div>
+
+    <h1 style="color:#16834b;">
+      Form Completed Successfully!
+    </h1>
+
+    <p>
+      Thank you for choosing AI Creative Studio.
+    </p>
+
+    <p>
+      Your customer form has been completed successfully.
+      Your order message is ready to send through WhatsApp.
+    </p>
+
+    <h3 style="color:#d18b00;">
+      Order Status: Pending Confirmation
+    </h3>
+
+    <a href="https://wa.me/917842648008"
+       class="button">
+       Open WhatsApp
+    </a>
+
+    <a href="https://www.instagram.com/_call_me_king_adithya_01/"
+       target="_blank"
+       rel="noopener"
+       class="button">
+       Open Instagram
+    </a>
+
+    <br><br>
+
+    <button onclick="goHome()" class="button secondary">
+      Back to Home
+    </button>
+
+  </div>
+</section>
+
   </script>
 </body>
 </html>
