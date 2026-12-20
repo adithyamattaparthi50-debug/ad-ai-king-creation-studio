@@ -355,25 +355,27 @@ document.getElementById("orderForm").addEventListener("submit", function(event) 
 
   window.scrollTo(0, 0);
 });
+<!-- SCREEN 2: Success Screen -->
+<section id="successScreen" style="display:none;">
+  <h1>✅ Form Completed Successfully!</h1>
+  <p>Thank you for choosing AI Creative Studio.</p>
 
-// Return to Screen 1
-function goHome() {
-  screen2.style.display = "none";
-  screen1.style.display = "block";
+  <a id="whatsappOrderLink" href="#" target="_blank">
+    Continue to WhatsApp
+  </a>
 
-  document.querySelector("header").style.display = "";
-  document.querySelector("footer").style.display = "";
+  <button id="instagramBtn">
+    Open Instagram
+  </button>
 
-  window.scrollTo(0, 0);
-}
+  <button onclick="goHome()">
+    Back to Home
+  </button>
+</section>
 
-// Open Instagram
-document.getElementById("instagramBtn").onclick = function() {
-  window.open(
-    "https://www.instagram.com/_call_me_king_adithya_01/",
-    "_blank"
-  );
-};
+<footer>
+  <!-- Your website footer -->
+</footer>
     
   </script>
 </body>
