@@ -334,6 +334,47 @@
       document.querySelector("footer").style.display = "";
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
+    
+const screen1 = document.getElementById("homeScreen");
+const screen2 = document.getElementById("successScreen");
+
+document.getElementById("orderForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  if (!this.checkValidity()) {
+    this.reportValidity();
+    return;
+  }
+
+  // Switch from Screen 1 to Screen 2
+  screen1.style.display = "none";
+  document.querySelector("header").style.display = "none";
+  document.querySelector("footer").style.display = "none";
+
+  screen2.style.display = "block";
+
+  window.scrollTo(0, 0);
+});
+
+// Return to Screen 1
+function goHome() {
+  screen2.style.display = "none";
+  screen1.style.display = "block";
+
+  document.querySelector("header").style.display = "";
+  document.querySelector("footer").style.display = "";
+
+  window.scrollTo(0, 0);
+}
+
+// Open Instagram
+document.getElementById("instagramBtn").onclick = function() {
+  window.open(
+    "https://www.instagram.com/_call_me_king_adithya_01/",
+    "_blank"
+  );
+};
+    
   </script>
 </body>
 </html>
